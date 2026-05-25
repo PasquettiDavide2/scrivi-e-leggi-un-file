@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\utente\\Downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D71054FE-C613-4BDC-8BAD-E6C56300B0B9}|ScriviELeggiUnFile\\ScriviELeggiUnFile.csproj|c:\\users\\utente\\downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\scrivieleggiunfile\\scrivieleggiunfile\\scrivieleggiunfile\\scrivieleggiunfile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D71054FE-C613-4BDC-8BAD-E6C56300B0B9}|ScriviELeggiUnFile\\ScriviELeggiUnFile.csproj|solutionrelative:scrivieleggiunfile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D71054FE-C613-4BDC-8BAD-E6C56300B0B9}|ScriviELeggiUnFile\\ScriviELeggiUnFile.csproj|C:\\Users\\utente\\Downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\scrivieleggiunfile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D71054FE-C613-4BDC-8BAD-E6C56300B0B9}|ScriviELeggiUnFile\\ScriviELeggiUnFile.csproj|solutionrelative:scrivieleggiunfile\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\Downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\Form1.cs",
+              "RelativeDocumentMoniker": "ScriviELeggiUnFile\\Form1.cs",
+              "ToolTip": "C:\\Users\\utente\\Downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\Form1.cs*",
+              "RelativeToolTip": "ScriviELeggiUnFile\\Form1.cs*",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwD8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:22:34.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Progettazione]",
+              "DocumentMoniker": "C:\\Users\\utente\\Downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\Form1.cs",
+              "RelativeDocumentMoniker": "ScriviELeggiUnFile\\Form1.cs",
+              "ToolTip": "C:\\Users\\utente\\Downloads\\consegna2.0\\consegna2.0\\consegna1.0\\consegna1.0\\consegna\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\ScriviELeggiUnFile\\Form1.cs [Progettazione]*",
+              "RelativeToolTip": "ScriviELeggiUnFile\\Form1.cs [Progettazione]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T07:15:47.166Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
